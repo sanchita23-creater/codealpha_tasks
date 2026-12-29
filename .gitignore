@@ -1,0 +1,20 @@
+﻿# Local environments, caches & secrets
+.venv/
+.venv-1/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+
+# Media & temporary uploads
+*.mp4
+*.avi
+*.mov
+*.mkv
+.DS_Store
+Thumbs.db

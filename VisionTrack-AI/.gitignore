@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+.venv-1/
+venv/
+env/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Frontend / Node
+frontend/node_modules/
+frontend/dist/
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Personal recordings, uploaded videos & generated outputs
+data/uploads/
+data/uploads_old
+data/*.mp4
+data/*.avi
+data/*.mov
+data/*.mkv
+results/*.mp4
+results/*.avi
+results/*.mov
+results/*.mkv
+results/*.tmp
+
+# Keep evaluation reports reproducible
+!evaluation/
+!evaluation/*.json
+!evaluation/*.csv
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+

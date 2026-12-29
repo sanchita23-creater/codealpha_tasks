@@ -1,0 +1,58 @@
+/* VisionTrack AI — Optical Field Journal Design Tokens */
+
+:root {
+  /* Paper & Surface Palette */
+  --paper: #f6f3ec;
+  --paper-alt: #efeae0;
+  --paper-deep: #e6dfd2;
+  --surface: #fcfbf8;
+  --surface-sunk: #ece7dc;
+
+  /* Ink Palette */
+  --ink: #181715;
+  --ink-secondary: #4e4a43;
+  --ink-muted: #767066;
+  --ink-subtle: #968f83;
+
+  /* Rules & Borders */
+  --rule: #d5cec1;
+  --rule-strong: #b9b0a0;
+  --rule-dark: #181715;
+
+  /* Primary Signal Accent — Optical Vermilion */
+  --accent: #d9381e;
+  --accent-hover: #b62b14;
+  --accent-soft: rgba(217, 56, 30, 0.08);
+  --accent-border: rgba(217, 56, 30, 0.35);
+
+  /* Semantic / Mineral Status Pigments */
+  --pine: #1f6b4e;
+  --pine-soft: rgba(31, 107, 78, 0.09);
+  --amber: #a86b14;
+  --amber-soft: rgba(168, 107, 20, 0.1);
+  --danger: #b5241b;
+  --danger-soft: rgba(181, 36, 27, 0.07);
+
+  /* Typography */
+  --font-display: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+  --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Layout */
+  --container-max: 1320px;
+  --gutter: clamp(1.25rem, 3.5vw, 3rem);
+  --nav-height: 68px;
+
+  /* Radii — restrained architectural precision */
+  --radius-none: 0px;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 160ms;
+  --duration-base: 280ms;
+  --duration-slow: 520ms;
+}
+
