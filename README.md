@@ -1,4 +1,4 @@
-﻿# CodeAlpha Internship Tasks
+﻿# CodeAlpha Tasks
 
 This repository contains projects completed for the **CodeAlpha Artificial Intelligence Internship**.
 
